@@ -40,6 +40,12 @@ Search for any GitHub username to instantly view profile information, featured r
 
 ---
 
+## Live Demo
+
+> https://github-profile-finder-pp.vercel.app/
+
+---
+
 ## Project Structure
 
 ```text
