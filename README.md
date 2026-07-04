@@ -1,0 +1,83 @@
+# GitHub Profile Finder
+
+A responsive GitHub Profile Finder built using **HTML, CSS, and JavaScript**.
+
+Search for any GitHub username to instantly view profile information, featured repositories, and useful statistics using the **GitHub REST API**.
+
+---
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- GitHub REST API
+
+---
+
+## Features
+
+- Search any public GitHub profile
+- Displays profile avatar, name, username, and bio
+- Shows followers, following, and public repository count
+- Displays location, company, website, and account creation date
+- Lists the latest updated public repositories
+- Loading and error states
+- Responsive modern UI inspired by GitHub Dark Theme
+- Keyboard support (Press Enter to search)
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/home.png" alt="Home Screen" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/profile.png" alt="Profile Result" width="800">
+</p>
+
+---
+
+## Project Structure
+
+```text
+github-profile-finder/
+│
+├── assets/
+│   ├── home.png
+│   └── profile.png
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+---
+
+## What I Learned
+
+This project helped me practice:
+
+- Working with the Fetch API
+- Using async/await and try/catch
+- Handling API responses and errors
+- DOM manipulation
+- Dynamic rendering of data
+- Working with multiple API endpoints
+- Building responsive user interfaces
+
+---
+
+## Connect with Me
+
+- GitHub: https://github.com/princepathak25
+- LinkedIn: https://www.linkedin.com/in/prince-pathak-142651373
+
+---
+
+### Author
+
+**Prince Pathak**
