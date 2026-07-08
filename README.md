@@ -4,7 +4,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![GitHub API](https://img.shields.io/badge/GitHub_API-181717?style=for-the-badge&logo=github&logoColor=white)
 
-Search for any GitHub username to instantly view profile information, featured repositories, and useful statistics using thIS featured Profile Finder.
+Search for any GitHub username to instantly view profile information, featured repositories, and useful statistics using this interactive Profile Finder.
 
 ---
 
