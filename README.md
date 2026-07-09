@@ -12,7 +12,7 @@ Search for any GitHub username to instantly view profile information, featured r
 
 - HTML5
 - CSS3
-- JavaScript (ES6+)
+- JavaScript (ES6+)   
 - GitHub REST API
 
 ---
